@@ -1,0 +1,4 @@
+Trong ngày đầu tiên trong series [22 ngày học phát âm tiếng Anh cùng Elight](https://elight.edu.vn/tag/22-ngay-hoc-phat-am-tieng-anh-cung-elight/) chúng ta cùng nhau học “**cách phát âm chuẩn cặp âm /i:/ & /ɪ/**” nhé! Đảm bảo sau khi học xong bài học này khả năng phát âm cặp âm /i:/ & /ɪ/ của các bạn sẽ hay hơn đấy!
+![Phát âm tiếng Anh âm /i:/ & /ɪ/](https://elight.edu.vn/wp-content/uploads/2019/01/cach-phat-am-cap-am-i.jpg)
+Đây là bài học đầu tiên trong series “22 Ngày Học Phát Âm cùng Elight” kết hợp độc quyền cùng với Dân Trí. Trong series này, các bạn sẽ được hướng dẫn cách đọc chuẩn 44 âm tiếng Anh theo tiêu chí “5 Dễ” của Elight.
+* Xem chi tiết nội dung tại bài viết: [Phát âm tiếng Anh cặp âm /i:/ & /ɪ/](https://elight.edu.vn/22-ngay-hoc-phat-am-tieng-anh-cung-elight-ngay-1-phat-am-cap-am-i-%C9%AA/)
